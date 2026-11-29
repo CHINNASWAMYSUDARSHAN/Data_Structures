@@ -23,6 +23,7 @@
 | [1881-maximum-value-after-insertion](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/1881-maximum-value-after-insertion/) | Medium |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/2042-check-if-numbers-are-ascending-in-a-sentence/) | Easy |
+| [2085-count-common-words-with-one-occurrence](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2716-minimize-string-length](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/2716-minimize-string-length/) | Easy |
 | [3280-convert-date-to-binary](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/3280-convert-date-to-binary/) | Easy |
@@ -130,6 +131,7 @@
 | [1773-count-items-matching-a-rule](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/1773-count-items-matching-a-rule/) | Easy |
 | [1816-truncate-sentence](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/1816-truncate-sentence/) | Easy |
 | [1929-concatenation-of-array](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/1929-concatenation-of-array/) | Easy |
+| [2085-count-common-words-with-one-occurrence](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2540-minimum-common-value](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/2540-minimum-common-value/) | Easy |
 | [2748-number-of-beautiful-pairs](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/2748-number-of-beautiful-pairs/) | Easy |
@@ -213,6 +215,7 @@
 | [1394-find-lucky-integer-in-an-array](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
+| [2085-count-common-words-with-one-occurrence](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2540-minimum-common-value](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/2540-minimum-common-value/) | Easy |
 | [2716-minimize-string-length](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/2716-minimize-string-length/) | Easy |
 | [2729-check-if-the-number-is-fascinating](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/2729-check-if-the-number-is-fascinating/) | Easy |
@@ -227,6 +230,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
+| [2085-count-common-words-with-one-occurrence](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2748-number-of-beautiful-pairs](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/2748-number-of-beautiful-pairs/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
