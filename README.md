@@ -106,6 +106,7 @@
 | [0053-maximum-subarray](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0053-maximum-subarray/) | Medium |
 | [0066-plus-one](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0066-plus-one/) | Easy |
 | [0075-sort-colors](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0075-sort-colors/) | Medium |
+| [0088-merge-sorted-array](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0088-merge-sorted-array/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0136-single-number](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0136-single-number/) | Easy |
@@ -145,6 +146,7 @@
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0042-trapping-rain-water/) | Hard |
 | [0075-sort-colors](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0075-sort-colors/) | Medium |
+| [0088-merge-sorted-array](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0125-valid-palindrome/) | Easy |
 | [0151-reverse-words-in-a-string](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
@@ -184,6 +186,7 @@
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0049-group-anagrams/) | Medium |
 | [0075-sort-colors](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0075-sort-colors/) | Medium |
+| [0088-merge-sorted-array](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0169-majority-element/) | Easy |
 | [0215-kth-largest-element-in-an-array](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0217-contains-duplicate/) | Easy |
