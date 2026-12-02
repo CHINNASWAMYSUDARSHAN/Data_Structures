@@ -98,6 +98,7 @@
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0014-longest-common-prefix](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0014-longest-common-prefix/) | Easy |
+| [0015-3sum](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0015-3sum/) | Medium |
 | [0033-search-in-rotated-sorted-array](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0041-first-missing-positive](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0041-first-missing-positive/) | Hard |
@@ -144,6 +145,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0015-3sum/) | Medium |
 | [0042-trapping-rain-water](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0042-trapping-rain-water/) | Hard |
 | [0075-sort-colors](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0088-merge-sorted-array/) | Easy |
@@ -184,6 +186,7 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0015-3sum/) | Medium |
 | [0049-group-anagrams](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0049-group-anagrams/) | Medium |
 | [0075-sort-colors](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0088-merge-sorted-array/) | Easy |
