@@ -97,6 +97,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0011-container-with-most-water](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0011-container-with-most-water/) | Medium |
 | [0014-longest-common-prefix](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0014-longest-common-prefix/) | Easy |
 | [0015-3sum](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0018-4sum/) | Medium |
@@ -146,6 +147,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0018-4sum/) | Medium |
 | [0042-trapping-rain-water](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0042-trapping-rain-water/) | Hard |
@@ -270,6 +272,7 @@
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0011-container-with-most-water/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [1323-maximum-69-number](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/1323-maximum-69-number/) | Easy |
