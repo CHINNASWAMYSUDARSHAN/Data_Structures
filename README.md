@@ -29,6 +29,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2716-minimize-string-length](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/2716-minimize-string-length/) | Easy |
 | [3280-convert-date-to-binary](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/3280-convert-date-to-binary/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -160,6 +161,7 @@
 | [0567-permutation-in-string](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0567-permutation-in-string/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [2540-minimum-common-value](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/2540-minimum-common-value/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/CHINNASWAMYSUDARSHAN/Data_Structures/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
