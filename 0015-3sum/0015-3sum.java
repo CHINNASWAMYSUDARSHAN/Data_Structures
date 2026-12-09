@@ -16,7 +16,7 @@ class Solution {
                     inner.add(nums[i]);
                     inner.add(nums[j]);
                     inner.add(nums[k]);
-                     outer.add(inner);
+                     outer.add(inner);       
                      j++;
                      k--;
                      while(j<k && nums[j]==nums[j-1]){
