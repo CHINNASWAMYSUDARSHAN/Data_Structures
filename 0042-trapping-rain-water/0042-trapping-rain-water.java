@@ -1,22 +1,24 @@
 class Solution {
     public int trap(int[] height) {
-       int res=0;
-		int lb[]=new int[height.length];
-		int rb[]=new  int[height.length];
-		lb[0]=height[0];
-		for(int i=1;i<height.length;i++) {
-			lb[i]=Math.max(height[i], lb[i-1]);
-		}
-		rb[height.length-1]=height[height.length-1];
-		for(int i=height.length-2;i>=0;i--) {
-			rb[i]=Math.max(height[i], rb[i+1]);
-		}
-		
-		for(int i=1;i<height.length-1;i++) {
-			int wl=Math.min(rb[i], lb[i]);
-			int tw=wl-height[i];
-			res+=tw;
-		} 
-        return res;
+      int low=0,high=height.length-1;
+      int leftMax=0,rightMax=0,total=0;
+      while(low<high){
+            if(height[low]<=height[high]){
+                if(leftMax>height[low]){
+                    total+=leftMax-height[low];
+                }else{
+                    leftMax=height[low];
+                }
+                low++;
+            }else{
+                if(rightMax>height[high]){
+                    total+=rightMax-height[high];
+                }else{
+                    rightMax=height[high];
+                }
+                high--;
+            }
+      }
+      return total;
     }
 }
